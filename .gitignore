@@ -1,0 +1,26 @@
+# Build output
+bin/
+cover.out
+*.test
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.sample
+*.pem
+*.key
+kubeconfig*
+
+# Editors / OS
+.idea/
+.vscode/
+**/.DS_Store
+
+# Claude Code local settings (shared skills in .claude/skills are committed)
+.claude/settings.local.json
+.claude/*.local.*
+CLAUDE.local.md
+
+# Local scratch
+data/
+test.go

@@ -1,0 +1,43 @@
+name: Bug report
+description: Report something that is not working
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! **Do not include credentials, tokens or kubeconfigs.**
+        For security issues, use the Security tab instead of a public issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include expected and actual behaviour.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Secret provider
+      options: [aws, gcp, vault, n/a]
+  - type: dropdown
+    id: broker
+    attributes:
+      label: Message broker
+      options: [pubsub, rabbitmq]
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Service commit/tag, Go version, External Secrets Operator version, Kubernetes version
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Remove any secrets before pasting.
+      render: text

@@ -1,0 +1,12 @@
+.git
+.github
+.claude
+.specify
+specs
+docs
+*.md
+.env
+.env.*
+!.env.sample
+bin/
+cover.out
