@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.7.0] - 2026-12-07
+
 First open-source release.
 
 ### Security
@@ -29,6 +31,7 @@ First open-source release.
 - A missing `.env` file is no longer fatal in `main`; configuration can come from the environment.
 - The service fails fast with a clear error when `MESSAGE_TYPE=pubsub` and `GCLOUD_PROJECT` is empty.
 - The websocket token is now query-escaped in the connection URL.
+- Bump `google.golang.org/api` to v0.317.0 and `google.golang.org/grpc` to v1.85.0 (#1).
 
 ### Removed
 
@@ -87,4 +90,5 @@ First open-source release.
 - Type and reason arguments when sending status.
 - Name, namespace and creation timestamp in event object metadata.
 
-[Unreleased]: https://github.com/BerryBytes/01cloud-external-secret/commits/main
+[Unreleased]: https://github.com/BerryBytes/01cloud-external-secret/compare/v1.7.0...HEAD
+[1.7.0]: https://github.com/BerryBytes/01cloud-external-secret/releases/tag/v1.7.0
